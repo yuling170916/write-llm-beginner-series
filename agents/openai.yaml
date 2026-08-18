@@ -1,0 +1,4 @@
+interface:
+  display_name: "大模型初学者系列写作"
+  short_description: "为初学者策划、撰写和审校带引用与配图的大模型文章系列"
+  default_prompt: "使用 $write-llm-beginner-series 为初学者撰写一篇带引用、扁平化配图建议和知识链的大模型公众号文章。"
